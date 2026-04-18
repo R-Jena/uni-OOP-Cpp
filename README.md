@@ -2,7 +2,7 @@
 
 Welcome to my Object-Oriented Programming (OOP) repository! This workspace contains a comprehensive collection of C++ programs, demonstrating everything from fundamental logic to advanced object-oriented paradigms. 
 
-## 📂 Core Concepts Covered
+## Core Concepts Covered
 * **Classes & Objects** – Understanding the blueprint and the instance.
 * **Encapsulation** – Data hiding and using access specifiers.
 * **Abstraction** – Using header files and abstract classes.
@@ -11,7 +11,7 @@ Welcome to my Object-Oriented Programming (OOP) repository! This workspace conta
 * **Constructors & Destructors** – Managing object lifecycles and memory.
 * **File Handling** – Reading and writing data to external files.
 
-## 🗂️ Repository Structure
+## Repository Structure
 ```text
 ├── function calls/
 │   ├── Call by Pointer.cpp
@@ -62,12 +62,7 @@ g++ filename.cpp -o output_name
 # Run the executable (Windows)
 output_name.exe
 ```
-## 🧠 Future Scope
+## Scope
 * Implementing advanced Data Structures (Linked Lists, Trees, Graphs) using OOP.
 * Multithreading and Concurrency in C++.
 * Socket programming for networking tools (Cybersecurity focus).
-
-## ✍️ Author
-**Rudranarayan Jena**<br>
-Founder @ <a href="https://github.com/Voxion-Labs" target="_blank">Voxion Labs</a><br>
-<a href="https://github.com/liambrooks-lab" target="_blank">GitHub Profile</a>
